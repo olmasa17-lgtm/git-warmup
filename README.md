@@ -1,1 +1,3 @@
-# homework-1Hello from olmasa
+﻿# git-warmup
+
+Hello from olmasa
